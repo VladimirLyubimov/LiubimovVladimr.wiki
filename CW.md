@@ -164,4 +164,6 @@ Makefile позволяет быстро собрать и скомпилиро�
 
 ## 7. Тестирование
 
-Рисование закрашенного 
+Запуск без аргументов
+
+!https://github.com/VladimirLyubimov/Vladimir-LiubimovVladimr/blob/master/Screenshots/01_Без_аргументов.png 
