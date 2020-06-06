@@ -164,11 +164,11 @@ Makefile позволяет быстро собрать и скомпилиро�
 
 # 7. Другие функции
 
-# 7.1. Компаратор cmp()
+## 7.1. Компаратор cmp()
 
 Разыменовывает два входных аргумента, как экземпляры структуры RecTangle, то есть как прямоугольники. Если площадь первого больше площади второго, возвращает 1. Если они равны - 0. Если меньше - -1.
 
-# 7.2. Функция сравнения строки с шаблоном CheckArgument()
+## 7.2. Функция сравнения строки с шаблоном CheckArgument()
 
 Принимает на вход шаблон и сравниваемую строку. При помощи регулярных выражений сравнивает шаблон со строкой. Если строка подходит под шаблон, то возвращает 0, иначе возвращает 1.
 
@@ -183,3 +183,65 @@ Makefile позволяет быстро собрать и скомпилиро�
 ![](https://github.com/VladimirLyubimov/Vladimir-LiubimovVladimr/blob/master/Screenshots/02_Неизвестная_опция.png)
 
 Запуск с опции с некорректным аргументом.
+
+![](https://github.com/VladimirLyubimov/Vladimir-LiubimovVladimr/blob/master/Screenshots/03_Некорректнная_строка_аргументов%20.png)
+
+Запуск с опцией, у которой недопустимое значение - красная компонента цвета больше 255.
+
+![](https://github.com/VladimirLyubimov/Vladimir-LiubimovVladimr/blob/master/Screenshots/04_Некорректные_значения_аргументов.png)
+
+Вывод справки
+
+![](https://github.com/VladimirLyubimov/Vladimir-LiubimovVladimr/blob/master/Screenshots/05_Вывод_справки.png)
+
+Исходное изображение
+
+![](https://github.com/VladimirLyubimov/Vladimir-LiubimovVladimr/blob/master/Screenshots/06_Исходное_изображение.png)
+
+Чёрный треугольник без заливки
+
+![](https://github.com/VladimirLyubimov/Vladimir-LiubimovVladimr/blob/master/Screenshots/07_Чёрный_треугольник%20(19).png)
+
+Черный треугольник, залитый белым цветом
+
+![](https://github.com/VladimirLyubimov/Vladimir-LiubimovVladimr/blob/master/Screenshots/08_Черный_треугольник_залитый_белым.png)
+
+Черный треугольник, залитый белым цветом и сохранённый в указанный файл
+
+![](https://github.com/VladimirLyubimov/Vladimir-LiubimovVladimr/blob/master/Screenshots/09_Чёрный_треугольник_залитый_белым_слхранённый_в_другой_файл.png)
+
+Коллаж два на два
+
+![](https://github.com/VladimirLyubimov/Vladimir-LiubimovVladimr/blob/master/Screenshots/10_Коллаж_2_на_2.png)
+
+Коллаж два на один
+
+![](https://github.com/VladimirLyubimov/Vladimir-LiubimovVladimr/blob/master/Screenshots/11_Коллаж_2_на_1.png)
+
+Коллаж один на один
+
+![](https://github.com/VladimirLyubimov/Vladimir-LiubimovVladimr/blob/master/Screenshots/12_Коллаж_1_на_1.png)
+
+Перекраска красного прямоугольника в жёлтый
+
+![](https://github.com/VladimirLyubimov/Vladimir-LiubimovVladimr/blob/master/Screenshots/13_Перекраска_красного_прямоугольника_в_жёлтый.png)
+
+Перекраска зелёного прямоугольника в белый
+
+![](https://github.com/VladimirLyubimov/Vladimir-LiubimovVladimr/blob/master/Screenshots/14_Перекраска_зелёного_прямоугольника_в_белый.png)
+
+Вывод информации об изображении
+
+![](https://github.com/VladimirLyubimov/Vladimir-LiubimovVladimr/blob/master/Screenshots/15_Вывод_информации_об_изображении.png)
+
+Новое исходное изображение
+
+![](https://github.com/VladimirLyubimov/Vladimir-LiubimovVladimr/blob/master/Screenshots/16_Ещё_одно_исходное_изображение.png)
+
+Коллаж 10 на 10
+
+![](https://github.com/VladimirLyubimov/Vladimir-LiubimovVladimr/blob/master/Screenshots/17_Коллаж_10_на_10.png)
+
+Жёлтый треугольник, залитый голубым
+
+![](https://github.com/VladimirLyubimov/Vladimir-LiubimovVladimr/blob/master/Screenshots/18_Жёлтый_треголник_залитый_белым.png)
